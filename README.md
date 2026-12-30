@@ -31,3 +31,11 @@
 
 ## 技術スタック
 HTML / CSS / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/whack-a-mole/
+
+## ライセンス
+
+[MIT License](LICENSE)
